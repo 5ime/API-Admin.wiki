@@ -23,10 +23,6 @@
 需要在每个API头部引用
 ```php
 include '../black.php';
-$path = __FILE__;
-$test = explode('\\',$path);
-$path = $test[count($test)-3]."/".$test[count($test)-2];
-file_get_contents('http://'.$_SERVER['HTTP_HOST'].'/getCount?id='.$path);";
 ```
 
 待编写...
